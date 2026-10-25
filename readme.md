@@ -1,5 +1,9 @@
 # **Pulau-Tioman**
 
+# Tioman Island Travel Information System
+
+A responsive multi-page web platform designed to map the geographical features, rain-forest ecosystems, and marine park parameters of Pulau Tioman, Malaysia.
+
 **Tioman Island promotion webpage**
 
 This is a promotion webpage for Tioman Island and all the fantastic things you can do there. Pulau means Island in Malay. On this site you can view the beautiful coral reefs, hotels and see what the Island has to offer.
@@ -13,6 +17,12 @@ So step into a jungle island adventure and visit Tioman Island. Check out our co
 
 
 ### Contents
+
+## Value Provision & Architectural Goals
+The portal offers a unified information repository for eco-tourists. It breaks down into three distinct semantic files to optimize user tracking workflows:
+1. **Core Portal Terminal (index.html):** Outlines basic island data and structural highlight feature sets.
+2. **Ecosystem Registry (jungle.html):** Formats trek routes via verified high-density structured custom HTML5 tables.
+3. **Marine Registry Terminal (sealife.html):** Implements automated carousel components alongside standard booking inputs.
 
 ### User Goals
 
@@ -43,6 +53,10 @@ So step into a jungle island adventure and visit Tioman Island. Check out our co
 - Provide useful and accurate content so the user gets the most useful information.
 - Increase overall website traffic by increasing rankings on search engine.
 
+## Third-Party Libraries & Attribution Code Logs
+- **Bootstrap (v5.3.8 Framework Package):** Utilized for structural table layout styling resets and JavaScript event listeners controlling slider animations.
+- **FontAwesome Vector Assets (v6.4.0 Hosted CDN):** Provides vector icons for callouts and navigation badges.
+- **Google Fonts Engine Database:** Hosts typography variables for 'Lato' (body tracking readable content) and 'Oswald' (headings display elements).
 
 ### Target Audience
 
@@ -203,7 +217,8 @@ CSS code for the webpage was valiated on W3C CSS Validation Service. It has retu
 | As a user, I want to be able to contact the creator for feedback or changes. | Yes through the comtact us page. | Yes |
 | As a user, I want the content to be accessible to anyone with diverse needs. | Yes tested with various methods. | Yes |
 
-
+## Deployment Framework Steps
+This repository is configured for immediate hosting services via GitHub Pages.
 
 # Deployment 
 
