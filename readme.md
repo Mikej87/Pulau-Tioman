@@ -154,7 +154,11 @@ The website was vigoruosly tested for functionality using both Chrome and Edge d
 ### Accessibility testing 
 
 I have use the web accessibility tool WAVE which helps determine if the content on the web page is accessible to 
+<<<<<<< HEAD
 individuals with diverse needs. There are some contrast errors on some images. But this is unavoidable. Images below of each page being tested.
+=======
+individuals with diverse needs. There is one warning on the nav but this is an essential link for the home page. Images below of each page being tested.
+>>>>>>> 83b5abf010c217a43f7a305422751144772c8af1
 ![Wavetool](assets/images/wave1.jpg.png)
 ![wavetool](assets/images/wave2.jpg.png)
 ![Wavetool](assets/images/wave3.jpg.png)
@@ -178,8 +182,8 @@ The Tioman Island website was examined for bugs and malfunctions using a variety
 
 ### HTML
 
-I have used W3C HTML Validation Service. I have tested all 3 html files.
-They all came back with no errors.
+I have used W3C HTML Validation Service. I have tested both html files.
+They both came back with no errors.
 ![htmlvalidator](assets/images/indexcheck1.png)
 ![htmlvalidator](assets/images/thankyoucheck1.png)
 
