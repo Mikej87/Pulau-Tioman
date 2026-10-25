@@ -237,7 +237,8 @@ a {
 
 p {
   color: var(--ink);
-  font-size: 1.1rem;
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.375rem);
+  line-height: 1.75;
   margin-bottom: 1.25rem;
   max-width: 70ch;
 }
