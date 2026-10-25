@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore scuba diving and snorkelling at the protected marine park environments of Tioman Island.">
+    <title>Tioman Marine Sanctuaries & Excursion Registry</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">   
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="master-header">
+      <div class="header-container container">
+        <a href="index.html" class="brand-link-logo">Pulau Tioman</a>
+        <div class="navwrap">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle Navigation Control"/>
+          <label for="nav-toggle" class="nav-toggle-label">
+            <span class="menu-toggle"><i class="fa-solid fa-bars"></i> Menu</span>
+          </label>
+          <nav class="nav-menu">
+            <ul id="menu">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="jungle.html">Jungle Hikes</a></li>
+              <li><a href="sealife.html" class="active">Marine Park</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- COMPONENT REVERSE FLEX WRAP ARRAY -->
+      <section class="section container">
+        <h2 class="section-title">Marine Sanctuaries</h2>
+        <div class="split-layout-flex split-layout-flex--reverse">
+          <div class="split-layout__text">
+            <p>
+              Tioman is a protected Marine Park, meaning commercial fishing is strictly banned within two nautical miles of the coastline. This regulation creates a safe haven for an incredible diversity of marine life, including sea turtles, blacktip reef sharks, octopuses, and over two hundred distinct coral species.
+            </p>
+            <p>
+              There are over 15 registered Scuba Diving and Freediving academies situated directly across the local fishing villages. Whether you are an expert diver exploring deep underwater topography or a snorkeller paddling right off the white sand beaches, Tioman offers exceptional clarity and warmth all year round.
+            </p>
+          </div>
+
+          <!-- DYNAMIC BOOTSTRAP INTERACTIVE JAVASCRIPT SLIDER INTERFACE -->
+          <div id="marineCarouselTerminal" class="carousel slide custom-slider-box" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#marineCarouselTerminal" data-bs-slide-to="0" class="active" aria-current="true" aria-label="View Sea Turtle Slide"></button>
+              <button type="button" data-bs-target="#marineCarouselTerminal" data-bs-slide-to="1" aria-label="View Coral Stingray Slide"></button>
+              <button type="button" data-bs-target="#marineCarouselTerminal" data-bs-slide-to="2" aria-label="View Tropical Fish Slide"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="assets/images/pexels-richard-segal-732340-1645028.jpg" class="d-block w-100" alt="Green sea turtle swimming gracefully over coral structures">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Protected Green Turtles</h5>
+                  <p>Encounter pristine protected marine sanctuaries.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/stingray.jpg" class="d-block w-100" alt="Blue spotted stingray resting on white ocean floor sand">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Demersal Ray Tracking</h5>
+                  <p>Explore thriving reef ecosystems filled with rare marine life.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="assets/images/bigfish.webp" class="d-block w-100" alt="Schooling tropical groupers surrounding coral rock layout shelves">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Pelagic Marine Schools</h5>
+                  <p>Swim alongside hundreds of unique tropical oceanic species.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#marineCarouselTerminal" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#marineCarouselTerminal" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH LEVEL CRITERIA CONSTRAINTS ELEMENT: USER BOOKING INPUT INTERFACE REGISTRY -->
+      <section id="contactus" class="section booking-form-section-bg-wrapper">
+        <div class="container">
+          <div class="form-card-container">
+            <h3 class="section-title text-center">Inquire & Book an Adventure</h3>
+            <form class="contact-form-block basic-bootstrap-form" action="https://codeinstitute.net" method="POST">
+              <div class="form-input-row">
+                <label for="username" class="form-custom-label"><span class="label-badge label-badge--name">Full Name</span></label>
+                <input type="text" id="username" name="fullname" class="form-control-input" placeholder="e.g., Jane Doe" required minlength="3">
+              </div>
+
+              <div class="form-input-row">
+                <label for="useremail" class="form-custom-label"><span class="label-badge label-badge--email">Email Address</span></label>
+                <input type="email" id="useremail" name="email" class="form-control-input" placeholder="jane.doe@example.com" required>
+              </div>
+
+              <div class="form-input-row">
+                <label for="excursion" class="form-custom-label"><span class="label-badge label-badge--name">Selected Activity</span></label>
+                <select id="excursion" name="activity" class="form-control-input form-select-element" required>
+                  <option value="" disabled selected>-- Select an Adventure Package --</option>
+                  <option value="scuba">PADI Open Water Scuba Diving Certification</option>
+                  <option value="freedive">Freediving Deep Breath Control Course</option>
+                  <option value="jungle">Guided Jungle Trekking Hike Tour</option>
+                </select>
+              </div>
+
+              <input type="submit" value="Submit Excursion Request Portfolio" class="submit-action-button-btn">
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-terminal">
+      <div class="container text-center">
+        <ul id="social-networks">
+          <li><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+        <p class="copyright">© 2026 Tioman Island Tourism. All Rights Reserved.</p>
+      </div>
