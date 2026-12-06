@@ -83,20 +83,15 @@ also has a clear and easy to read style, making it suitable for web design and p
 ### Colour Scheme 
 
 The colour scheme chosen based on the background image. All the colours are tropical to match the colours of the Island.
-![Colours](assets/images/Coolors.png)
+![Colours](assets/images/coolorsgrid2.png)
 
-I have also attached a contrast grid to show the possibility of different combinations, these can make the website look 
-more visually appealing.
-
-![Contrast Grid](assets/images/contrastgrid.png)
-
-| CSS name | HEX    | Comment           | 
-| -------- | ------ | ----------------- |
-| Pakistan Green| #283104| Background colour |
-| Desert Sand | #F3D7BF | Background colour for the Header |
-| Yinmn Blue | #709BFF | Font colour |
-| Yale Blue | #1B3B77 | Background colour/p |
-| Smoky Black | #F6D2CB | Background colour for footer/p |
+| HEX    | Comment           | 
+| ------ | ----------------- |
+| #f3d7bf| Background colour |
+| #3a3a3a | Background colour for the Header |
+| #1b3b77 | Font colour |
+| #244d88 | Background colour/p |
+| #f3d78f | Background colour for footer/p |
 
 
 ### Images 
@@ -156,6 +151,7 @@ It also contains home icon which brings you back to the homepage.
 Coolors 
 Balsamiq
 Google Pics
+Bootstrap
 
 ### Bugs 
 
@@ -167,16 +163,15 @@ The website was vigoruosly tested for functionality using both Chrome and Edge d
 
 ### Accessibility testing 
 
-I have use the web accessibility tool WAVE which helps determine if the content on the web page is accessible to 
-<<<<<<< HEAD
+I have use the web accessibility tool WAVE which helps determine if the content on the web page is accessible to
 individuals with diverse needs. There are some contrast errors on some images. But this is unavoidable. Images below of each page being tested.
 =======
 individuals with diverse needs. There is one warning on the nav but this is an essential link for the home page. Images below of each page being tested.
 >>>>>>> 83b5abf010c217a43f7a305422751144772c8af1
-![Wavetool](assets/images/wave1.jpg.png)
-![wavetool](assets/images/wave2.jpg.png)
-![Wavetool](assets/images/wave3.jpg.png)
-![Wavetool](assets/images/wave4.jpg.png)
+![Wavetool](assets/images/wave5.png)
+![wavetool](assets/images/wave6.png)
+![Wavetool](assets/images/wave7.png)
+![Wavetool](assets/images/wave8.png)
 
 ### Lighthouse testing 
 
@@ -270,6 +265,7 @@ The Tioman Island website was deployed early in the process to GitHub pages via 
    Images:
 
    Google images
+   istock images
     
 
 
