@@ -1,11 +1,11 @@
 :root {
-  /* Color Framework Design Matrix */
-  --bg: #f3d7bf;                  /* Warm sandy beach color backdrop */
-  --ink: #3a3a3a;                 /* High readability gray body copy token */
-  --text: #1b3b77;                /* Bold oceanic blue heading focus color */
-  --brand: #244d88;               /* Deep structural marine brand focus color */
-  --brand-contrast: #f3d78f;      /* Soft tropical light gold highlights */
-  --card-white: #ffffff;          /* Clean white container layers */
+  /* Color Framework Design */
+  --bg: #f3d7bf;                  
+  --ink: #3a3a3a;                 
+  --text: #1b3b77;                
+  --brand: #244d88;            
+  --brand-contrast: #f3d78f;      
+  --card-white: #ffffff;          
 
   /* Global Dimension Tokens */
   --maxw: 1200px;
@@ -17,9 +17,6 @@
   --shadow: 0 4px 20px rgba(58, 58, 58, 0.12);
 }
 
-/* --------------------------------------------------------------------------
-   2. Reset Layer Framework Rules
-   -------------------------------------------------------------------------- */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -49,9 +46,6 @@ a {
   transition: color 0.2s ease-in-out;
 }
 
-/* --------------------------------------------------------------------------
-   3. FIXED MASTER NAVIGATION BAR (Solves Section Merging Bug)
-   -------------------------------------------------------------------------- */
 .master-header {
   background-color: var(--brand);
   padding: 1.25rem 0;
@@ -190,9 +184,6 @@ a {
   }
 }
 
-/* --------------------------------------------------------------------------
-   4. Landing Page Banner & Text Layout Architectures
-   -------------------------------------------------------------------------- */
 .hero-banner {
   min-height: 45vh;
   background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.45)), url("../images/longbeach.jpg") center/cover no-repeat;
@@ -299,55 +290,52 @@ p {
   }
 }
 
-/* --------------------------------
-   5. Visual Distinction Multipliers (Showcase Cards)
-   -------------------------------- */
 .showcase-bg {
   background-color: var(--brand);
 }
 
-.showcase-cards-grid {
+.showcase-image-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
-  margin-top: 1rem;
+  margin-top: 2rem;
 }
 
-.showcase-card {
-  background: var(--card-white);
-  padding: 2.5rem 1.5rem;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+/* Removes card box styling for a clean image + text look */
+.showcase-item {
+  background: transparent;
+  border: none;
+  box-shadow: none;
   text-align: center;
-  transition: transform 0.25s ease;
+  color: #ffffff; /* Matches your text-white heading */
 }
 
-.showcase-card:hover {
-  transform: translateY(-5px);
+/* Controls image sizing and cropping */
+.showcase-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; /* Prevents image stretching */
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  display: block;
 }
 
-.showcase-icon {
-  font-size: 2.5rem;
-  color: var(--brand);
-  margin-bottom: 1.25rem;
+.showcase-item h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
 }
 
-.showcase-card h4 {
-  font-family: "Oswald", sans-serif;
-  color: var(--text);
-  margin-bottom: 0.75rem;
-  font-weight: 600;
+.showcase-item p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.9;
 }
-
 @media (min-width: 768px) {
   .showcase-cards-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
-/* --------------------------------
-   6. Data Infrastructure Arrays (Regulated Trekking Tables)
-   -------------------------------- */
 .data-table-wrapper-block {
   background-color: rgba(255, 255, 255, 0.4);
 }
@@ -376,23 +364,8 @@ p {
   color: var(--ink);
 }
 
-/* --------------------------------
-   7. Interactive Carousels & Dynamic Widgets
-   -------------------------------- */
-.custom-slider-box {
-  width: 100%;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.custom-slider-box .carousel-item img {
-  height: 420px;
-  object-fit: cover;
-}
-
 .carousel-caption {
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(46, 33, 185, 0.55);
   backdrop-filter: blur(4px);
   inset: auto 0 0 0;
   padding: 1.5rem;
@@ -404,7 +377,6 @@ p {
   font-weight: 600;
 }
 
-/* --- Banner Structure Variant --- */
 .history-hero {
   min-height: 40vh;
   background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.3)), url("../images/tioman-TwinPeaks.jpg") center/cover no-repeat;
@@ -415,10 +387,11 @@ p {
 
 #cover-text {
   background: rgba(255, 255, 255, 0.95);
-  padding: 2rem;
+  padding: 15px 20px;
   border-radius: var(--radius) var(--radius) 0 0;
   box-shadow: var(--shadow);
   width: min(100%, 750px);
+  max-width: 350px;
   margin-inline: auto;
   border-top: 4px solid var(--brand);
 }
