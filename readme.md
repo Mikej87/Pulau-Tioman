@@ -83,7 +83,7 @@ also has a clear and easy to read style, making it suitable for web design and p
 ### Colour Scheme 
 
 The colour scheme chosen based on the background image. All the colours are tropical to match the colours of the Island.
-![Colours](assets/images/Coolorsgrid2.png)
+![Colours](assets/images/coolorsgrid2.png)
 
 | HEX    | Comment           | 
 | ------ | ----------------- |
@@ -168,10 +168,10 @@ individuals with diverse needs. There are some contrast errors on some images. B
 =======
 individuals with diverse needs. There is one warning on the nav but this is an essential link for the home page. Images below of each page being tested.
 >>>>>>> 83b5abf010c217a43f7a305422751144772c8af1
-![Wavetool](assets/images/wave5.jpg.png)
-![wavetool](assets/images/wave6.jpg.png)
-![Wavetool](assets/images/wave7.jpg.png)
-![Wavetool](assets/images/wave8.jpg.png)
+![Wavetool](assets/images/wave5.png)
+![wavetool](assets/images/wave6.png)
+![Wavetool](assets/images/wave7.png)
+![Wavetool](assets/images/wave8.png)
 
 ### Lighthouse testing 
 
