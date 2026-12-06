@@ -391,7 +391,7 @@ p {
   border-radius: var(--radius) var(--radius) 0 0;
   box-shadow: var(--shadow);
   width: min(100%, 750px);
-  max-width: 350px;
+  max-width: 350px
   margin-inline: auto;
   border-top: 4px solid var(--brand);
 }
