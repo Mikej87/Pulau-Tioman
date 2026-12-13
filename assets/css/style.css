@@ -1,5 +1,5 @@
 :root {
-  /* Color Framework Design */
+  /* Color Framework */
   --bg: #f3d7bf;                  
   --ink: #3a3a3a;                 
   --text: #1b3b77;                
@@ -7,7 +7,7 @@
   --brand-contrast: #f3d78f;      
   --card-white: #ffffff;          
 
-  /* Global Dimension Tokens */
+  /* Global Dimensions */
   --maxw: 1200px;
   --radius: 12px;
   --radius-sm: 6px;
@@ -76,7 +76,7 @@ a {
   color: var(--brand-contrast);
 }
 
-/* Menu Wrap Positioning Tokens */
+/* Menu Wrap Positioning */
 .navwrap {
   position: relative;
 }
@@ -92,7 +92,6 @@ a {
   border: 0;
 }
 
-/* Mobile Toggle Hamburger Label Interface Element */
 .nav-toggle-label {
   cursor: pointer;
 }
@@ -110,7 +109,7 @@ a {
   font-size: 1.125rem;
 }
 
-/* Handheld Menu Drawer Shell Box */
+/* Menu */
 .nav-menu {
   display: none;
   position: absolute;
@@ -148,7 +147,7 @@ a {
   color: var(--brand);
 }
 
-/* Checkbox Toggle Activation Matrix Trigger */
+/* Checkbox Toggle */
 .nav-toggle:checked ~ .nav-menu {
   display: block;
 }
@@ -234,7 +233,6 @@ p {
   max-width: 70ch;
 }
 
-/* --- About Component Rules --- */
 .about-layout-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -255,7 +253,6 @@ p {
   }
 }
 
-/* --- Split Image Component Layer Rules --- */
 .split-layout-flex {
   display: grid;
   grid-template-columns: 1fr;
@@ -301,13 +298,12 @@ p {
   margin-top: 2rem;
 }
 
-/* Removes card box styling for a clean image + text look */
 .showcase-item {
   background: transparent;
   border: none;
   box-shadow: none;
   text-align: center;
-  color: #ffffff; /* Matches your text-white heading */
+  color: #ffffff;
 }
 
 /* Controls image sizing and cropping */
@@ -391,7 +387,7 @@ p {
   border-radius: var(--radius) var(--radius) 0 0;
   box-shadow: var(--shadow);
   width: min(100%, 750px);
-  max-width: 350px
+  max-width: 350px;
   margin-inline: auto;
   border-top: 4px solid var(--brand);
 }
@@ -403,9 +399,7 @@ p {
   margin-bottom: 0.5rem;
 }
 
-/* --------------------------------
-   8. Validated Dynamic Booking Form Blocks
-   -------------------------------- */
+/* Booking Form */
 .booking-form-section-bg-wrapper {
   background-color: var(--brand);
 }
